@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Pastikan tidak ada max-width yang membatasi */
+#root {
+  width: 100%;
+}
+
+body {
+  width: 100%;
+}
+
+nav a {
+  color: inherit !important;
+}
